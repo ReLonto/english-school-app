@@ -1,0 +1,418 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English School Dashboard</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&family=Baloo+2:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20260407-2" />
+  </head>
+  <body>
+    <nav class="topbar">
+      <div class="topbar-brand"><span class="flag">GB</span> English School</div>
+      <div class="topbar-nav">
+        <button id="dashboardNavBtn" class="nav-btn active" type="button">Dashboard</button>
+        <button id="programNavBtn" class="nav-btn" type="button">Program</button>
+        <button id="wordsNavBtn" class="nav-btn" type="button">Words</button>
+        <button id="practiceNavBtn" class="nav-btn" type="button">Practice</button>
+        <button id="statsNavBtn" class="nav-btn" type="button">Stats</button>
+      </div>
+    </nav>
+
+    <main class="app-shell">
+      <section id="dashboardView" class="view">
+        <div class="container">
+          <header class="welcome-card fade-up">
+            <div class="welcome-tag">English School</div>
+            <h1 class="welcome-title">Learn English through your school path</h1>
+            <p class="welcome-sub">
+              Daily practice, smart review, and topic-based progress built around the school
+              curriculum.
+            </p>
+            <div class="welcome-dots">
+              <div class="welcome-dot on"></div>
+              <div class="welcome-dot"></div>
+              <div class="welcome-dot"></div>
+            </div>
+          </header>
+
+          <section class="stats-grid">
+            <article class="stat-card fade-up delay-1">
+              <div class="stat-icon blue">P</div>
+              <p class="stat-label">Today's Practice</p>
+              <h2 id="todayPracticeCount" class="stat-value">0 cards ready</h2>
+              <p id="todayPracticeMeta" class="stat-sub">Review and new cards will appear here.</p>
+            </article>
+
+            <article class="stat-card fade-up delay-2">
+              <div class="stat-icon green">T</div>
+              <p class="stat-label">Tomorrow</p>
+              <h2 id="dashboardTomorrowTitle" class="stat-value">No preview yet</h2>
+              <p id="dashboardTomorrowMeta" class="stat-sub">The next lesson preview will appear here.</p>
+            </article>
+
+            <article class="stat-card fade-up delay-3">
+              <div class="stat-icon amber">S</div>
+              <p class="stat-label">Studied</p>
+              <h2 id="progressSummaryValue" class="stat-value">0 units tracked</h2>
+              <p id="progressSummaryMeta" class="stat-sub">Your learning progress will update as you practice.</p>
+            </article>
+
+            <article class="stat-card fade-up delay-4">
+              <div class="stat-icon rose">F</div>
+              <p class="stat-label">Daily Streak</p>
+              <h2 id="currentStreakValue" class="stat-value">0 day streak</h2>
+              <p id="longestStreakValue" class="stat-sub">Longest streak: 0 days</p>
+              <span class="stat-badge warn">Keep going</span>
+            </article>
+          </section>
+
+          <section class="cta-row fade-up delay-3">
+            <button id="startPracticeButton" class="btn-primary" type="button">Start 5-minute practice</button>
+            <button id="chooseTopicButton" class="btn-ghost" type="button">Choose topic</button>
+          </section>
+
+          <section class="learning-path-card fade-up delay-3">
+            <div class="learning-path-head">
+              <div>
+                <p class="learning-path-label">Current Learning Path</p>
+                <h2 id="currentPathTitle" class="learning-path-title">All courses - All grades</h2>
+              </div>
+              <button id="editPathButton" class="btn-ghost btn-ghost-small" type="button">Edit path</button>
+            </div>
+            <p id="currentPathMeta" class="learning-path-copy">
+              Choose a course and grade to build a school-focused route.
+            </p>
+          </section>
+
+          <div class="section-title fade-up delay-4">This Week</div>
+          <section class="progress-card fade-up delay-4">
+            <div class="progress-label">
+              <span>Weekly rhythm</span>
+              <span id="weeklyProgressText">Stay consistent</span>
+            </div>
+            <div class="weekly-track">
+              <div class="weekly-fill" id="weeklyFill"></div>
+            </div>
+            <div class="streak-row">
+              <div class="streak-day">
+                <div class="streak-dot done">M</div>
+                <div class="streak-name">Mon</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot done">T</div>
+                <div class="streak-name">Tue</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot today">W</div>
+                <div class="streak-name">Wed</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot">T</div>
+                <div class="streak-name">Thu</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot">F</div>
+                <div class="streak-name">Fri</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot">S</div>
+                <div class="streak-name">Sat</div>
+              </div>
+              <div class="streak-day">
+                <div class="streak-dot">S</div>
+                <div class="streak-name">Sun</div>
+              </div>
+            </div>
+          </section>
+
+          <div class="section-title fade-up delay-5">Program Chapters</div>
+          <section id="topicsGrid" class="topics-grid fade-up delay-5">
+            <article class="topic-card">
+              <div class="topic-card-icon">A</div>
+              <div class="topic-card-name">Topics will appear here</div>
+              <div class="topic-card-sub">Choose a course and grade to load your program map.</div>
+              <div class="topic-progress-mini"><div class="topic-progress-mini-fill" style="width: 0%"></div></div>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section id="programView" class="view hidden">
+        <div class="container">
+          <header class="practice-header fade-up">
+            <div class="practice-header-left">
+              <div class="practice-tag">Program Map</div>
+              <h1>Follow your chapters</h1>
+              <p id="programHeaderMeta">Choose a course and grade to open a chapter-based school route.</p>
+            </div>
+            <button id="programBackToDashboard" class="back-btn" type="button">Back to dashboard</button>
+          </header>
+
+          <section class="unit-chooser fade-up delay-1">
+            <div class="chooser-grid">
+              <div class="chooser-field">
+                <label for="programCourseSelect">Course</label>
+                <select id="programCourseSelect" class="unit-select"></select>
+              </div>
+              <div class="chooser-field">
+                <label for="programGradeSelect">Grade</label>
+                <select id="programGradeSelect" class="unit-select"></select>
+              </div>
+            </div>
+          </section>
+
+          <section class="stats-panel fade-up delay-2">
+            <div class="stats-panel-head">
+              <h2 class="flow-title">Chapter Journey</h2>
+              <p id="programPathMeta" class="stats-panel-copy">Your current program route</p>
+            </div>
+            <div class="flow-steps chapter-steps">
+              <div class="flow-step active">
+                <div class="flow-step-circle">1</div>
+                <div class="flow-step-label">Learn words</div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-circle">2</div>
+                <div class="flow-step-label">Word check</div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-circle">3</div>
+                <div class="flow-step-label">Patterns</div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-circle">4</div>
+                <div class="flow-step-label">Practice</div>
+              </div>
+              <div class="flow-step">
+                <div class="flow-step-circle">5</div>
+                <div class="flow-step-label">Checkpoint</div>
+              </div>
+            </div>
+          </section>
+
+          <section id="chapterGrid" class="topics-grid fade-up delay-3">
+            <article class="topic-card">
+              <div class="topic-card-icon">A</div>
+              <div class="topic-card-name">Chapters will appear here</div>
+              <div class="topic-card-sub">Choose a course and grade to load your chapter map.</div>
+              <div class="topic-progress-mini"><div class="topic-progress-mini-fill" style="width: 0%"></div></div>
+            </article>
+          </section>
+        </div>
+      </section>
+
+      <section id="practiceView" class="view hidden">
+        <div class="container">
+          <header class="practice-header fade-up">
+            <div class="practice-header-left">
+              <div class="practice-tag">Practice Session</div>
+              <h1>Today's lesson</h1>
+              <p id="tomorrowLesson">Unit state: 0 reps - 1d interval</p>
+            </div>
+            <button id="backToDashboard" class="back-btn" type="button">Back to dashboard</button>
+          </header>
+
+          <section class="status-bar fade-up delay-1">
+            <div id="sessionStats" class="status-text">Today: 0 reviews - 0 new</div>
+            <div class="mode-badge">School Unit Mode</div>
+          </section>
+
+          <section class="unit-chooser fade-up delay-2">
+            <div class="chooser-grid">
+              <div class="chooser-field">
+                <label for="courseSelect">Choose topic</label>
+                <select id="courseSelect" class="unit-select"></select>
+              </div>
+              <div class="chooser-field">
+                <label for="gradeSelect">Choose grade</label>
+                <select id="gradeSelect" class="unit-select"></select>
+              </div>
+            </div>
+            <div class="chooser-field chooser-field-unit">
+              <label for="unitSelect">Choose unit</label>
+              <select id="unitSelect" class="unit-select"></select>
+            </div>
+          </section>
+
+          <section class="flow-card fade-up delay-3">
+            <h2 class="flow-title">How the lesson works</h2>
+            <div class="flow-steps">
+              <button class="flow-step active" data-section="words" type="button">
+                <div class="flow-step-circle">1</div>
+                <div class="flow-step-label">Learn words</div>
+              </button>
+              <button class="flow-step" data-section="patterns" type="button">
+                <div class="flow-step-circle">2</div>
+                <div class="flow-step-label">Pattern cards</div>
+              </button>
+              <button class="flow-step" data-section="rule" type="button">
+                <div class="flow-step-circle">3</div>
+                <div class="flow-step-label">Rule focus</div>
+              </button>
+              <button class="flow-step" data-section="practice" type="button">
+                <div class="flow-step-circle">4</div>
+                <div class="flow-step-label">Sentence practice</div>
+              </button>
+              <button class="flow-step" data-section="review" type="button">
+                <div class="flow-step-circle">5</div>
+                <div class="flow-step-label">Checkpoint</div>
+              </button>
+            </div>
+          </section>
+
+          <section id="practiceSessionContent" class="card-wrap fade-up delay-4">
+            <div class="progress-track">
+              <div id="progressFill" class="progress-fill"></div>
+            </div>
+
+            <article id="card" class="card" role="button" tabindex="0">
+              <p id="cardType" class="card-type">Vocabulary</p>
+              <h3 id="cardFront" class="card-front">tap to start</h3>
+              <p id="cardBack" class="card-back hidden"></p>
+            </article>
+
+            <div id="practiceAnswerOptions" class="answer-options"></div>
+            <button id="practiceNextItemButton" class="btn-secondary hidden" type="button">Next card</button>
+
+            <div class="actions">
+              <button class="btn btn-hard" data-grade="again" type="button">Repeat soon</button>
+              <button class="btn btn-good" data-grade="good" type="button">Doing well</button>
+              <button class="btn btn-easy" data-grade="easy" type="button">Easy for me</button>
+            </div>
+          </section>
+
+          <section id="sessionCompleteScreen" class="session-complete hidden fade-up delay-4">
+            <div class="check-anim">OK</div>
+            <div class="complete-tag">Practice complete</div>
+            <h2>Session Complete</h2>
+            <div id="sessionCompleteCount" class="reviewed">You reviewed 0 cards.</div>
+            <div id="sessionCompleteMessage" class="note">
+              Nice work. Small daily wins build strong English habits.
+            </div>
+            <button id="completionBackToDashboard" class="btn-primary" type="button">Back to Dashboard</button>
+          </section>
+        </div>
+      </section>
+
+      <section id="wordsView" class="view hidden">
+        <div class="container">
+          <header class="practice-header fade-up">
+            <div class="practice-header-left">
+              <div class="practice-tag">Word Study</div>
+              <h1>Learn words step by step</h1>
+              <p id="wordsHeaderMeta">Choose a unit and study its vocabulary as separate flashcards.</p>
+            </div>
+            <button id="wordsBackToDashboard" class="back-btn" type="button">Back to dashboard</button>
+          </header>
+
+          <section class="unit-chooser fade-up delay-1">
+            <div class="chooser-grid">
+              <div class="chooser-field">
+                <label for="wordCourseSelect">Course</label>
+                <select id="wordCourseSelect" class="unit-select"></select>
+              </div>
+              <div class="chooser-field">
+                <label for="wordGradeSelect">Grade</label>
+                <select id="wordGradeSelect" class="unit-select"></select>
+              </div>
+            </div>
+            <div class="chooser-field chooser-field-unit">
+              <label for="wordUnitSelect">Topic</label>
+              <select id="wordUnitSelect" class="unit-select"></select>
+            </div>
+          </section>
+
+          <section class="word-study-card fade-up delay-2">
+            <div class="word-study-top">
+              <div>
+                <p id="wordStudyLabel" class="panel-label">Topic words</p>
+                <h2 id="wordStudyTitle" class="word-study-title">Choose a topic</h2>
+              </div>
+              <p id="wordStudyCounter" class="word-study-counter">0 / 0 words</p>
+            </div>
+
+            <div class="word-mode-switch">
+              <button id="newWordsModeBtn" class="nav-btn active" type="button">New words</button>
+              <button id="reviewWordsModeBtn" class="nav-btn" type="button">Review words</button>
+            </div>
+
+            <div class="progress-track">
+              <div id="wordStudyProgress" class="progress-fill"></div>
+            </div>
+
+            <article id="wordCard" class="card word-card" role="button" tabindex="0">
+              <p id="wordCardTrack" class="card-type">Vocabulary card</p>
+              <h3 id="wordCardFront" class="card-front">Select a topic to start</h3>
+              <p id="wordCardBack" class="card-back hidden"></p>
+            </article>
+
+            <div id="wordAnswerOptions" class="answer-options"></div>
+            <button id="wordNextItemButton" class="btn-secondary hidden" type="button">Next word</button>
+
+            <div class="word-actions">
+              <button id="prevWordButton" class="btn btn-hard hidden" type="button">Previous</button>
+              <button id="flipWordButton" class="btn btn-good hidden" type="button">Flip card</button>
+              <button id="nextWordButton" class="btn btn-easy hidden" type="button">Next</button>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section id="statsView" class="view hidden">
+        <div class="container">
+          <header class="practice-header fade-up">
+            <div class="practice-header-left">
+              <div class="practice-tag">Statistics</div>
+              <h1>Your learning progress</h1>
+              <p id="statsHeaderMeta">A clearer view of streaks, reviews, topic progress, and mastery.</p>
+            </div>
+            <button id="statsBackToDashboard" class="back-btn" type="button">Back to dashboard</button>
+          </header>
+
+          <section class="stats-screen-grid fade-up delay-1">
+            <article class="stat-card">
+              <div class="stat-icon rose">F</div>
+              <p class="stat-label">Current streak</p>
+              <h2 id="statsCurrentStreak" class="stat-value">0</h2>
+              <p class="stat-sub">days in a row</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon amber">L</div>
+              <p class="stat-label">Longest streak</p>
+              <h2 id="statsLongestStreak" class="stat-value">0</h2>
+              <p class="stat-sub">best result so far</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon blue">R</div>
+              <p class="stat-label">Total reviews</p>
+              <h2 id="statsTotalReviews" class="stat-value">0</h2>
+              <p class="stat-sub">successful review actions</p>
+            </article>
+            <article class="stat-card">
+              <div class="stat-icon green">M</div>
+              <p class="stat-label">Mastered topics</p>
+              <h2 id="statsMasteredTopics" class="stat-value">0</h2>
+              <p class="stat-sub">topics with strong progress</p>
+            </article>
+          </section>
+
+          <section class="stats-panel fade-up delay-2">
+            <div class="stats-panel-head">
+              <h2 class="flow-title">Progress By Topic</h2>
+              <p id="statsPathMeta" class="stats-panel-copy">Current route summary</p>
+            </div>
+            <div id="statsTopicList" class="stats-topic-list"></div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <script src="app.js?v=20260407-2"></script>
+  </body>
+</html>

@@ -1,0 +1,267 @@
+[
+  {
+    "id": "spotlight-2-family-and-friends",
+    "track": "spotlight",
+    "grade": 2,
+    "cefr": "Pre-A1",
+    "unit": "Family and Friends",
+    "topic": "Spotlight 2",
+    "lessonForTomorrow": true,
+    "items": [
+      { "type": "vocabulary", "content": { "front": "mother", "back": "мама" } },
+      { "type": "vocabulary", "content": { "front": "father", "back": "папа" } },
+      { "type": "vocabulary", "content": { "front": "sister", "back": "сестра" } },
+      { "type": "vocabulary", "content": { "front": "brother", "back": "брат" } },
+      { "type": "vocabulary", "content": { "front": "grandma", "back": "бабушка" } },
+      { "type": "vocabulary", "content": { "front": "grandpa", "back": "дедушка" } },
+      { "type": "vocabulary", "content": { "front": "family", "back": "семья" } },
+      { "type": "vocabulary", "content": { "front": "friend", "back": "друг" } },
+      { "type": "pattern", "content": { "front": "This is my mother.", "back": "Это моя мама." } },
+      { "type": "pattern", "content": { "front": "Who is this?", "back": "Кто это?" } },
+      { "type": "pattern", "content": { "front": "This is my brother.", "back": "Это мой брат." } },
+      { "type": "pattern", "content": { "front": "My family is big.", "back": "Моя семья большая." } },
+      { "type": "pattern", "content": { "front": "She is my grandma.", "back": "Она моя бабушка." } },
+      { "type": "rule", "content": { "title": "this is + family word", "front": "Use this is to introduce a person." } }
+      ,
+      { "type": "practice", "content": { "title": "Match the family member", "front": "mother -> ?", "back": "мама" } },
+      { "type": "practice", "content": { "title": "Complete the phrase", "front": "This is my ...", "back": "brother / sister / mother / father" } },
+      { "type": "practice", "content": { "title": "Choose the right answer", "front": "Who is this? - This is my ...", "back": "grandma" } }
+    ]
+  },
+  {
+    "id": "spotlight-2-home-and-room",
+    "track": "spotlight",
+    "grade": 2,
+    "cefr": "Pre-A1",
+    "unit": "Home and Room",
+    "topic": "Spotlight 2",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "house", "back": "дом" } },
+      { "type": "vocabulary", "content": { "front": "room", "back": "комната" } },
+      { "type": "vocabulary", "content": { "front": "bed", "back": "кровать" } },
+      { "type": "vocabulary", "content": { "front": "table", "back": "стол" } },
+      { "type": "vocabulary", "content": { "front": "chair", "back": "стул" } },
+      { "type": "vocabulary", "content": { "front": "window", "back": "окно" } },
+      { "type": "vocabulary", "content": { "front": "door", "back": "дверь" } },
+      { "type": "vocabulary", "content": { "front": "ball", "back": "мяч" } },
+      { "type": "pattern", "content": { "front": "This is my room.", "back": "Это моя комната." } },
+      { "type": "pattern", "content": { "front": "The ball is on the bed.", "back": "Мяч на кровати." } },
+      { "type": "pattern", "content": { "front": "The book is on the table.", "back": "Книга на столе." } },
+      { "type": "pattern", "content": { "front": "The cat is in the room.", "back": "Кот в комнате." } },
+      { "type": "pattern", "content": { "front": "Open the door, please.", "back": "Открой дверь, пожалуйста." } },
+      { "type": "rule", "content": { "title": "in / on", "front": "Use in for inside and on for on a surface." } }
+      ,
+      { "type": "practice", "content": { "title": "Pick the room word", "front": "bed / chair / room", "back": "room words from the topic" } },
+      { "type": "practice", "content": { "title": "Finish the sentence", "front": "The ball is ... the bed.", "back": "on" } },
+      { "type": "practice", "content": { "title": "Find the place", "front": "The cat is ... the room.", "back": "in" } }
+    ]
+  },
+  {
+    "id": "spotlight-2-animals-and-actions",
+    "track": "spotlight",
+    "grade": 2,
+    "cefr": "Pre-A1",
+    "unit": "Animals and Actions",
+    "topic": "Spotlight 2",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "cat", "back": "кот" } },
+      { "type": "vocabulary", "content": { "front": "dog", "back": "собака" } },
+      { "type": "vocabulary", "content": { "front": "jump", "back": "прыгать" } },
+      { "type": "vocabulary", "content": { "front": "run", "back": "бегать" } },
+      { "type": "vocabulary", "content": { "front": "swim", "back": "плавать" } },
+      { "type": "vocabulary", "content": { "front": "bird", "back": "птица" } },
+      { "type": "vocabulary", "content": { "front": "fish", "back": "рыба" } },
+      { "type": "vocabulary", "content": { "front": "frog", "back": "лягушка" } },
+      { "type": "pattern", "content": { "front": "I can jump.", "back": "Я умею прыгать." } },
+      { "type": "pattern", "content": { "front": "Can you run?", "back": "Ты умеешь бегать?" } },
+      { "type": "pattern", "content": { "front": "The frog can jump.", "back": "Лягушка умеет прыгать." } },
+      { "type": "pattern", "content": { "front": "The fish can swim.", "back": "Рыба умеет плавать." } },
+      { "type": "pattern", "content": { "front": "I can't fly.", "back": "Я не умею летать." } },
+      { "type": "rule", "content": { "title": "can / can't", "front": "Use can to talk about ability." } }
+      ,
+      { "type": "practice", "content": { "title": "Choose the action", "front": "fish -> ?", "back": "swim" } },
+      { "type": "practice", "content": { "title": "Complete with can", "front": "A bird ... fly.", "back": "can" } },
+      { "type": "practice", "content": { "title": "True for you", "front": "I can ...", "back": "run / jump / swim" } }
+    ]
+  },
+  {
+    "id": "spotlight-3-school-things",
+    "track": "spotlight",
+    "grade": 3,
+    "cefr": "A1",
+    "unit": "School Things",
+    "topic": "Spotlight 3",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "school bag", "back": "школьная сумка" } },
+      { "type": "vocabulary", "content": { "front": "pencil", "back": "карандаш" } },
+      { "type": "vocabulary", "content": { "front": "book", "back": "книга" } },
+      { "type": "vocabulary", "content": { "front": "ruler", "back": "линейка" } },
+      { "type": "vocabulary", "content": { "front": "rubber", "back": "ластик" } },
+      { "type": "vocabulary", "content": { "front": "pen", "back": "ручка" } },
+      { "type": "vocabulary", "content": { "front": "notebook", "back": "тетрадь" } },
+      { "type": "vocabulary", "content": { "front": "desk", "back": "парта" } },
+      { "type": "pattern", "content": { "front": "I have got a pencil.", "back": "У меня есть карандаш." } },
+      { "type": "pattern", "content": { "front": "Have you got a ruler?", "back": "У тебя есть линейка?" } },
+      { "type": "pattern", "content": { "front": "Yes, I have.", "back": "Да, есть." } },
+      { "type": "pattern", "content": { "front": "No, I haven't.", "back": "Нет." } },
+      { "type": "pattern", "content": { "front": "This is my school bag.", "back": "Это моя школьная сумка." } },
+      { "type": "rule", "content": { "title": "have got questions", "front": "Use Have you got...? to ask about possession." } }
+      ,
+      { "type": "practice", "content": { "title": "Ask and answer", "front": "Have you got a pen?", "back": "Yes, I have. / No, I haven't." } },
+      { "type": "practice", "content": { "title": "Complete the bag", "front": "I have got a ...", "back": "book / ruler / pencil" } },
+      { "type": "practice", "content": { "title": "Choose the school item", "front": "desk / notebook / cat", "back": "school items only" } }
+    ]
+  },
+  {
+    "id": "spotlight-3-food-and-shopping",
+    "track": "spotlight",
+    "grade": 3,
+    "cefr": "A1",
+    "unit": "Food and Shopping",
+    "topic": "Spotlight 3",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "bread", "back": "хлеб" } },
+      { "type": "vocabulary", "content": { "front": "milk", "back": "молоко" } },
+      { "type": "vocabulary", "content": { "front": "apple", "back": "яблоко" } },
+      { "type": "vocabulary", "content": { "front": "juice", "back": "сок" } },
+      { "type": "vocabulary", "content": { "front": "banana", "back": "банан" } },
+      { "type": "vocabulary", "content": { "front": "cake", "back": "торт" } },
+      { "type": "vocabulary", "content": { "front": "cheese", "back": "сыр" } },
+      { "type": "vocabulary", "content": { "front": "shop", "back": "магазин" } },
+      { "type": "pattern", "content": { "front": "I'd like some milk.", "back": "Я бы хотел немного молока." } },
+      { "type": "pattern", "content": { "front": "Can I have an apple?", "back": "Можно мне яблоко?" } },
+      { "type": "pattern", "content": { "front": "Here you are.", "back": "Вот, пожалуйста." } },
+      { "type": "pattern", "content": { "front": "I like cake.", "back": "Мне нравится торт." } },
+      { "type": "pattern", "content": { "front": "I don't like cheese.", "back": "Мне не нравится сыр." } },
+      { "type": "rule", "content": { "title": "I'd like", "front": "Use I'd like to ask for food politely." } }
+      ,
+      { "type": "practice", "content": { "title": "Make an order", "front": "I'd like some ...", "back": "juice / milk / bread" } },
+      { "type": "practice", "content": { "title": "Pick the food word", "front": "banana / desk / ruler", "back": "banana" } },
+      { "type": "practice", "content": { "title": "Reply politely", "front": "Can I have a cake?", "back": "Here you are." } }
+    ]
+  },
+  {
+    "id": "spotlight-4-my-day",
+    "track": "spotlight",
+    "grade": 4,
+    "cefr": "A1",
+    "unit": "My Day",
+    "topic": "Spotlight 4",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "get up", "back": "вставать" } },
+      { "type": "vocabulary", "content": { "front": "breakfast", "back": "завтрак" } },
+      { "type": "vocabulary", "content": { "front": "homework", "back": "домашняя работа" } },
+      { "type": "vocabulary", "content": { "front": "go to school", "back": "идти в школу" } },
+      { "type": "vocabulary", "content": { "front": "lunch", "back": "обед" } },
+      { "type": "vocabulary", "content": { "front": "go home", "back": "идти домой" } },
+      { "type": "vocabulary", "content": { "front": "watch TV", "back": "смотреть телевизор" } },
+      { "type": "vocabulary", "content": { "front": "go to bed", "back": "ложиться спать" } },
+      { "type": "pattern", "content": { "front": "I get up at seven.", "back": "Я встаю в семь." } },
+      { "type": "pattern", "content": { "front": "I usually do my homework.", "back": "Обычно я делаю домашнюю работу." } },
+      { "type": "pattern", "content": { "front": "I have breakfast at eight.", "back": "Я завтракаю в восемь." } },
+      { "type": "pattern", "content": { "front": "I go to bed at ten.", "back": "Я ложусь спать в десять." } },
+      { "type": "pattern", "content": { "front": "I always go to school in the morning.", "back": "Я всегда иду в школу утром." } },
+      { "type": "rule", "content": { "title": "present simple routines", "front": "Use present simple for everyday habits." } }
+      ,
+      { "type": "practice", "content": { "title": "Order the day", "front": "get up -> breakfast -> school", "back": "daily routine order" } },
+      { "type": "practice", "content": { "title": "Complete the routine", "front": "I ... to bed at ten.", "back": "go" } },
+      { "type": "practice", "content": { "title": "Choose the frequency word", "front": "I ... do my homework.", "back": "usually / always" } }
+    ]
+  },
+  {
+    "id": "enjoy-2-hello-english",
+    "track": "enjoy_english",
+    "grade": 2,
+    "cefr": "Pre-A1",
+    "unit": "Hello English",
+    "topic": "Enjoy English 2",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "hello", "back": "привет" } },
+      { "type": "vocabulary", "content": { "front": "friend", "back": "друг" } },
+      { "type": "vocabulary", "content": { "front": "name", "back": "имя" } },
+      { "type": "pattern", "content": { "front": "What's your name?", "back": "Как тебя зовут?" } },
+      { "type": "pattern", "content": { "front": "My name is Ben.", "back": "Меня зовут Бен." } },
+      { "type": "rule", "content": { "title": "I am / My name is", "front": "Use I am or My name is to introduce yourself." } }
+    ]
+  },
+  {
+    "id": "enjoy-2-games-and-toys",
+    "track": "enjoy_english",
+    "grade": 2,
+    "cefr": "Pre-A1",
+    "unit": "Games and Toys",
+    "topic": "Enjoy English 2",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "ball", "back": "мяч" } },
+      { "type": "vocabulary", "content": { "front": "doll", "back": "кукла" } },
+      { "type": "vocabulary", "content": { "front": "play", "back": "играть" } },
+      { "type": "pattern", "content": { "front": "Let's play!", "back": "Давай играть!" } },
+      { "type": "pattern", "content": { "front": "I can skip.", "back": "Я умею прыгать на скакалке." } },
+      { "type": "rule", "content": { "title": "Let's + verb", "front": "Use Let's to invite someone to do something together." } }
+    ]
+  },
+  {
+    "id": "enjoy-3-green-school",
+    "track": "enjoy_english",
+    "grade": 3,
+    "cefr": "A1",
+    "unit": "Green School",
+    "topic": "Enjoy English 3",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "lesson", "back": "урок" } },
+      { "type": "vocabulary", "content": { "front": "blackboard", "back": "доска" } },
+      { "type": "vocabulary", "content": { "front": "write", "back": "писать" } },
+      { "type": "pattern", "content": { "front": "We have English on Monday.", "back": "У нас английский в понедельник." } },
+      { "type": "pattern", "content": { "front": "Open your book, please.", "back": "Открой книгу, пожалуйста." } },
+      { "type": "rule", "content": { "title": "classroom commands", "front": "Use short verb forms for classroom instructions." } }
+    ]
+  },
+  {
+    "id": "enjoy-3-new-friend",
+    "track": "enjoy_english",
+    "grade": 3,
+    "cefr": "A1",
+    "unit": "New Friend",
+    "topic": "Enjoy English 3",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "country", "back": "страна" } },
+      { "type": "vocabulary", "content": { "front": "hobby", "back": "хобби" } },
+      { "type": "vocabulary", "content": { "front": "age", "back": "возраст" } },
+      { "type": "pattern", "content": { "front": "I am from Russia.", "back": "Я из России." } },
+      { "type": "pattern", "content": { "front": "I am nine years old.", "back": "Мне девять лет." } },
+      { "type": "rule", "content": { "title": "to be facts", "front": "Use am, is, are for age, origin and simple facts." } }
+    ]
+  },
+  {
+    "id": "enjoy-4-school-subjects",
+    "track": "enjoy_english",
+    "grade": 4,
+    "cefr": "A1",
+    "unit": "School Subjects",
+    "topic": "Enjoy English 4",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "Maths", "back": "математика" } },
+      { "type": "vocabulary", "content": { "front": "Science", "back": "окружающий мир / science" } },
+      { "type": "vocabulary", "content": { "front": "timetable", "back": "расписание" } },
+      { "type": "pattern", "content": { "front": "My favourite subject is Art.", "back": "Мой любимый предмет — ИЗО." } },
+      { "type": "pattern", "content": { "front": "We have Maths on Friday.", "back": "У нас математика в пятницу." } },
+      { "type": "rule", "content": { "title": "days and subjects", "front": "Use on with days of the week." } }
+    ]
+  },
+  {
+    "id": "enjoy-4-travel-and-city",
+    "track": "enjoy_english",
+    "grade": 4,
+    "cefr": "A1",
+    "unit": "Travel and City",
+    "topic": "Enjoy English 4",
+    "items": [
+      { "type": "vocabulary", "content": { "front": "bus", "back": "автобус" } },
+      { "type": "vocabulary", "content": { "front": "museum", "back": "музей" } },
+      { "type": "vocabulary", "content": { "front": "street", "back": "улица" } },
+      { "type": "pattern", "content": { "front": "Go straight.", "back": "Иди прямо." } },
+      { "type": "pattern", "content": { "front": "I go to school by bus.", "back": "Я езжу в школу на автобусе." } },
+      { "type": "rule", "content": { "title": "go by + transport", "front": "Use by with bus, train, car and plane." } }
+    ]
+  }
+]
